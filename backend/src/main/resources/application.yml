@@ -1,0 +1,25 @@
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${PORT:8080}
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:h2:file:./data/shopstream}
+    username: ${DATABASE_USER:sa}
+    password: ${DATABASE_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+  jackson:
+    default-property-inclusion: non_null
+shopstream:
+  frontend-origin: ${FRONTEND_ORIGIN:http://localhost:5173,http://127.0.0.1:5173}
+  internal-api: ${INTERNAL_API_URL:http://127.0.0.1:${server.port}}
+  embeddings:
+    base-url: ${EMBEDDING_BASE_URL:http://127.0.0.1:11434/v1}
+    api-key: ${EMBEDDING_API_KEY:}
+    model: ${EMBEDDING_MODEL:nomic-embed-text}
+  chat:
+    base-url: ${CHAT_BASE_URL:http://127.0.0.1:11434/v1}
+    api-key: ${CHAT_API_KEY:}
+    model: ${CHAT_MODEL:qwen2.5:3b}
