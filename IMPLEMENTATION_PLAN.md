@@ -298,7 +298,7 @@ Example mappings
 | Running Shorts | Running belt, running socks, insulated bottle |
 | USB-C Hub 7-Port | Wireless mouse, desk cable organizer, laptop stand |
 
-Seed enough products for three or more valid recommendations on main demo products. Return at most six, with no duplicate or self-recommendations. For sparse mappings, return all valid matches. The UI displays two independent strips and navigates to the selected item's product page.
+Seed enough products for three or more valid recommendations on every seeded product. Return at most six, with no duplicate or self-recommendations. For future sparse mappings, return all valid matches. The UI displays two independent strips and navigates to the selected item's product page.
 
 The reason for separating the strategies is that similar products serve the same purpose while complements support using the original product. A provider interface allows personalization to be added later.
 

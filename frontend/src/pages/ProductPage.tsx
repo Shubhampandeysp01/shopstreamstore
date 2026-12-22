@@ -9,7 +9,8 @@ import { categoryLabel, errorMessage, money } from '../components/format';
 import { useCart } from '../context/CartContext';
 
 export function ProductPage() {
-  const { id = '' } = useParams();
+  const { id: routeId = '' } = useParams();
+  const id = /^\d{3}$/.test(routeId) ? 'PRD-' + routeId : routeId;
   const cart = useCart();
   const [product, setProduct] = useState<Product | null>(null);
   const [similar, setSimilar] = useState<RelatedItem[]>([]);

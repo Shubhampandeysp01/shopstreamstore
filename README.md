@@ -203,6 +203,8 @@ Live verification in an isolated test database also passed:
 - Real unavailable embedding endpoint returning `KEYWORD_FALLBACK`.
 - The normal demo database retained the initial stock levels.
 
+The discovery integration test also checks that each of the 18 seeded products returns three to six similar products and three to six complementary products.
+
 ```bash
 cd frontend
 npm run build

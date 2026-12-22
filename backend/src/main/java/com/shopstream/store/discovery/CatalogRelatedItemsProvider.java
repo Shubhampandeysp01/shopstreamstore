@@ -21,7 +21,7 @@ public class CatalogRelatedItemsProvider implements RelatedItemsProvider {
         Map.entry("PRD-008", List.of(rule("004", "A matching layer for active days."), rule("012", "Comfortable training socks."), rule("013", "Keep your hands free while exercising."))),
         Map.entry("PRD-009", List.of(rule("018", "Pair with a portable mouse."), rule("010", "Keep your charging setup handy."), rule("007", "Power your devices away from an outlet."))),
         Map.entry("PRD-010", List.of(rule("007", "Power your devices from a portable battery."), rule("001", "Charge your wireless earbuds."), rule("009", "Complete your portable laptop setup."))),
-        Map.entry("PRD-011", List.of(rule("001", "Keep your earbuds protected."), rule("010", "Carry your charging cable inside."))),
+        Map.entry("PRD-011", List.of(rule("001", "Keep your earbuds protected."), rule("010", "Carry your charging cable inside."), rule("007", "Keep your audio devices powered on longer trips."))),
         Map.entry("PRD-012", List.of(rule("004", "Lightweight shorts for training."), rule("013", "A belt for carrying your phone."), rule("014", "Hydration for your run."))),
         Map.entry("PRD-013", List.of(rule("004", "Complete your running outfit."), rule("012", "Extra comfort for long runs."), rule("014", "Stay hydrated during workouts."))),
         Map.entry("PRD-014", List.of(rule("004", "Breathable apparel for active days."), rule("013", "Carry small essentials on your walk."), rule("008", "A warm layer after exercise."))),

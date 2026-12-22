@@ -74,6 +74,10 @@ export function CatalogPage() {
     const next = new URLSearchParams(params);
     next.set('page', String(value));
     setParams(next);
+    scrollToCatalog();
+  }
+
+  function scrollToCatalog() {
     document.getElementById('catalog')?.scrollIntoView({ behavior: 'smooth' });
   }
 
@@ -102,14 +106,14 @@ export function CatalogPage() {
         </div>
       </div>
       <div className="hero-art">
-        <Link className="hero-photo hero-photo-primary" to="/products/005" aria-label="Explore Ceramic Pour-Over Set">
+        <Link className="hero-photo hero-photo-primary" to="/?category=HOME" onClick={scrollToCatalog} aria-label="Explore Home & living">
           <img src="/products/coffee.webp" alt="Ceramic pour-over coffee dripper and glass carafe" />
           <span>Home & living <ArrowUpRight size={16} /></span>
         </Link>
-        <Link className="hero-photo hero-photo-top" to="/products/001" aria-label="Explore Wireless Earbuds Pro">
+        <Link className="hero-photo hero-photo-top" to="/?category=ELECTRONICS" onClick={scrollToCatalog} aria-label="Explore Electronics">
           <img src="/products/earbuds.webp" alt="Wireless earbuds in their charging case" /><span>Electronics <ArrowUpRight size={15} /></span>
         </Link>
-        <Link className="hero-photo hero-photo-bottom" to="/products/004" aria-label="Explore Running Shorts">
+        <Link className="hero-photo hero-photo-bottom" to="/?category=APPAREL" onClick={scrollToCatalog} aria-label="Explore Apparel">
           <img src="/products/shorts.webp" alt="Navy running shorts" /><span>Apparel <ArrowUpRight size={15} /></span>
         </Link>
       </div>

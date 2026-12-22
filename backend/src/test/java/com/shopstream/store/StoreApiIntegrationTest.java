@@ -61,6 +61,17 @@ class StoreApiIntegrationTest {
             assertThat(item.path("productId").asText()).isNotEqualTo("PRD-001");
             assertThat(item.path("product").path("category").asText()).isEqualTo("ELECTRONICS");
         });
+
+        JsonNode catalog = json(mvc.perform(get("/products").param("size", "100"))
+                .andExpect(status().isOk()).andReturn()).path("content");
+        for (JsonNode product : catalog) {
+            String productId = product.path("id").asText();
+            for (String type : List.of("SIMILAR", "COMPLEMENT")) {
+                JsonNode recommendations = json(mvc.perform(get("/products/" + productId + "/related").param("type", type))
+                        .andExpect(status().isOk()).andReturn());
+                assertThat(recommendations.size()).as("%s recommendations for %s", type, productId).isBetween(3, 6);
+            }
+        }
     }
 
     @Test
